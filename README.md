@@ -1,0 +1,3 @@
+# BasicsampleforwritingunitteststhatmockstheAndroidframework
+
+Android sample project: BasicsampleforwritingunitteststhatmockstheAndroidframework.
